@@ -1,0 +1,175 @@
+* {
+  color: white;
+  text-decoration: none;
+}
+
+body {
+ margin-top: 100px;
+ background-color: black;
+ margin-left: 150px;
+ margin-right: 150px;
+}
+
+.navbar {
+  color: white;
+  height: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  border: 1px solid white;
+  position: fixed;
+  top: 30px;
+  left:25%;
+  right: 25%;
+  background-color: #292929;
+  align-items: center;
+  border-radius: 16px;
+}
+
+.navbar a {
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+}
+
+.top-text, .daniel {
+  color: white;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 0px;
+}
+
+.top-text {
+  margin-top: 100px;
+}
+
+.profile {
+  color: white;
+  margin-top: 70px;
+}
+
+.profile-picture {
+  height: 500px;
+  border-radius: 5%;
+  float: left;
+  margin-right: 20px;
+}
+
+.albums {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.albums img {
+  height: 200px;
+}
+
+table {
+  margin: 0 auto;
+  margin-top: 70px;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+tr {
+  height: 30px;
+}
+
+th {
+  text-align: left;
+  background-color: #292929;
+}
+
+th, td {
+  color: white;
+  border: 1px solid white;
+  padding: 10px;
+  width: 700px;
+}
+
+form, label, input, textarea {
+  color: white;
+  width: 900px;
+}
+
+input, textarea {
+  background-color: black;
+  border: 1px solid white;
+  padding: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.pesan {
+  height: 200px;
+  text-align: start;
+  padding: 0;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+input:focus,
+input:valid,
+input:active {
+  background-color: black;
+  color: white;
+  outline: none; 
+}
+
+.submit {
+  cursor: pointer;
+  width: 100px;
+}
+
+.submit:active {
+  width: 120px;
+  height: 40px;
+}
+
+.artists {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 70px;
+  text-align: center;
+}
+
+.artists img {
+  height: 200px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 80px;
+  border-top: 1px solid white;
+  margin-left: -150px;
+  margin-right: -150px;
+}
+
+.footer img {
+  margin-left: 20px;
+  margin-right: 20px ;
+}
+
+.spotify-logo {
+  border-radius: 60px;
+  width: 30px;
+}
+
+.yt-logo {
+  border-radius: 60px;
+  width: 30px;
+}
+
+.ig-logo {
+  border-radius: 60px;
+  width: 30px;
+}
